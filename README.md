@@ -5,10 +5,10 @@
 
 <!--START_SECTION:activity-->
 - 🍱 Pushed [35110dd](https://github.com/hyduez/dotfiles/commit/35110ddf3ad3aa4c86e0a8239e43c2631755a606) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
-- 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [35110dd](https://github.com/hyduez/dotfiles/commit/35110ddf3ad3aa4c86e0a8239e43c2631755a606) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [35110dd](https://github.com/hyduez/dotfiles/commit/35110ddf3ad3aa4c86e0a8239e43c2631755a606) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
+- 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 <!--END_SECTION:activity-->
 
 <details>
