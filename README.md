@@ -4,11 +4,11 @@
 ### Latest Activity on GitHub :octocat:
 
 <!--START_SECTION:activity-->
+- 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
+- 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
+- ⭐ Added a star to [margelo/nitro-ui](https://github.com/margelo/nitro-ui)
 - 🍱 Pushed [a0e8e72](https://github.com/hyduez/dotfiles/commit/a0e8e7256296fbad81595df2e671ec21c2c48571) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
-- 🍱 Pushed [66cb09b](https://github.com/hyduez/dotfiles/commit/66cb09bebb19a0f3170e449e9dace0691e5724d8) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
-- 🍱 Pushed [329f839](https://github.com/hyduez/dotfiles/commit/329f8390c810c9233835947dedcd6f8746bca231) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
-- 🍱 Pushed [66cb09b](https://github.com/hyduez/dotfiles/commit/66cb09bebb19a0f3170e449e9dace0691e5724d8) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 <!--END_SECTION:activity-->
 
 <details>
