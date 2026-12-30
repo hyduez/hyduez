@@ -4,11 +4,11 @@
 ### Latest Activity on GitHub :octocat:
 
 <!--START_SECTION:activity-->
+- 🍱 Pushed [79de4e3](https://github.com/hyduez/dotfiles/commit/79de4e3b0e58901dec6b8fb4c1371037e6b24246) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [297cafe](https://github.com/hyduez/dotfiles/commit/297cafe0489a3e663a15a37b831b092c1ad89ab4) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [79de4e3](https://github.com/hyduez/dotfiles/commit/79de4e3b0e58901dec6b8fb4c1371037e6b24246) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 - 🍱 Pushed [79de4e3](https://github.com/hyduez/dotfiles/commit/79de4e3b0e58901dec6b8fb4c1371037e6b24246) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
-- 🍱 Pushed [ae99a27](https://github.com/hyduez/dotfiles/commit/ae99a27cf6fbb64233ffe66fd952e73ab1e5eb49) in [hyduez/dotfiles](https://github.com/hyduez/dotfiles)
 <!--END_SECTION:activity-->
 
 <details>
